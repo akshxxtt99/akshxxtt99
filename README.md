@@ -1,10 +1,3 @@
-👋 Hi, I’m Ayushman Sahay
-🚀 Full-Stack | 🤖 Gen AI | ⚙️ AI Automation
-  
-
-<!--
-**akshxxtt99/akshxxtt99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
 # 💫 About Me:
 👨‍💻 Developing responsive frontend applications  <br>🚀 Building real-world JavaScript projects  <br>📈 Strengthening core programming fundamentals  <br><br>🌱 Deepening my understanding of JavaScript (ES6+)  <br>⚛️ Exploring React and modern frontend tools  <br>🔍 Learning how the web works behind the scenes  <br><br>💬 Ask me about:<br>- JavaScript basics  <br>- DOM manipulation  <br>- Frontend project ideas  <br>- Git & GitHub  <br><br>📫 How to reach me:<br>- LinkedIn: https://www.linkedin.com/in/ayushmaan-sahay-904319395/<br>- Email: ayushmansahay7990@gmail.com
 
